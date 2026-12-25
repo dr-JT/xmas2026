@@ -28,7 +28,7 @@ open_gift <- function(year, p) {
   }
   msg <- gift_message()
   say("Correct! This year's water is more acidic than the historical average,")
-  say("and the difference is statistically fish-nificant.\n")
+  say("and the difference is statistically significant.\n")
   draw_quietly(celebrate(msg))
   say("MERRY CHRISTMAS!\n", paste(strwrap(msg, 60), collapse = "\n"))
   invisible(TRUE)
@@ -65,10 +65,5 @@ check_p <- function(x) {
 }
 
 gift_message <- function() {
-  x <- "370050061c0e0d0e4f090a051d44131d15161501104f4f0400081b44290e030a1e4f100b060345030a07110a0445000e1710181f1714554421263f2925222d2d2a232635212726"
-  b <- strtoi(substring(x, seq(1, nchar(x), 2), seq(2, nchar(x), 2)), 16L)
-  k <- rep_len(utf8ToInt("copepod"), length(b))
-  out <- rawToChar(as.raw(bitwXor(b, k)))
-  Encoding(out) <- "UTF-8"
-  out
+  "To claim your present, show your code to Jason."
 }
