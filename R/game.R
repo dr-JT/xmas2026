@@ -65,7 +65,7 @@ check_p <- function(x) {
 }
 
 gift_message <- function() {
-  x <- x <- readLines(system.file("gift.dat", package = "xmas2026"), warn = FALSE)[1]
+  x <- x <- readLines(system.file("gift.dat", package = "xmas_2026"), warn = FALSE)[1]
   b <- strtoi(substring(x, seq(1, nchar(x), 2), seq(2, nchar(x), 2)), 16L)
   k <- rep_len(utf8ToInt("copepod"), length(b))
   out <- rawToChar(as.raw(bitwXor(b, k)))
