@@ -1,0 +1,4 @@
+export(open_gift, ocean)
+import(graphics)
+importFrom(grDevices, adjustcolor, colorRampPalette, dev.flush, dev.hold)
+importFrom(stats, runif, rnorm)

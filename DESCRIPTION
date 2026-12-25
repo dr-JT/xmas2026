@@ -1,0 +1,14 @@
+Package: xmas_2026
+Title: One Plot and One t-Test Open the Gift
+Version: 1.0.0
+Authors@R: person("Jason", "Tsukahara", email = "noreply@example.com", role = c("aut", "cre"))
+Description: A tiny puzzle. Plot some ocean pH data, run a t-test, and use
+    the answers to open a Christmas gift.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: graphics, grDevices, stats
+NeedsCompilation: no
+Packaged: 2026-12-25 17:25:26 UTC; root
+Author: Jason Tsukahara [aut, cre]
+Maintainer: Jason Tsukahara <noreply@example.com>
