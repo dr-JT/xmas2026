@@ -1,4 +1,4 @@
-\name{seacret}
+\name{xmas2026}
 \alias{open_gift}\alias{ocean}
 \title{Open the gift}
 \description{Plot \code{ocean} to find the year pH crashed, run a t-test comparing

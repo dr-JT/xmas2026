@@ -1,4 +1,4 @@
-Package: xmas_2026
+Package: xmas2026
 Title: One Plot and One t-Test Open the Gift
 Version: 1.0.0
 Authors@R: person("Jason", "Tsukahara", email = "noreply@example.com", role = c("aut", "cre"))
